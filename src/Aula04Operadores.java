@@ -24,6 +24,7 @@ public class Aula04Operadores {
         boolean cartaoInternacionalAceito = true;
         boolean compraAutorizada = saldoNaconta >= valorDacompra && cartaoInternacionalAceito;
 
+
 //Verificando temperatura
         int temp1 = 10;
         int temp2 = 15;
@@ -66,6 +67,12 @@ public class Aula04Operadores {
         boolean estaBanido = false;
         boolean entradaLiberada = (idadePermitidaBalada >= 18) && (estaBanido == false);
         System.out.println ("A entrada está liberada ? " +entradaLiberada);
+
+        double valorTotalContaCorrente = 200;
+        double valorTotalContaPoupaca = 10000;
+        float valorPlaystation = 5000F;
+        boolean isPlaystationCincoCompravel = (valorTotalContaCorrente > valorPlaystation) || (valorTotalContaPoupaca > valorPlaystation);
+        System.out.println("Da para comprar ? "+ isPlaystationCincoCompravel);
 
 //
     }
